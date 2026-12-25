@@ -61,8 +61,8 @@ Created DAX measures to perform calculations:
 
 
 
-
-# Sales Performance Analysis Dashboard – Power BI
+# POWER BI SUMMATIVE ASSESSMENT 
+## Sales Performance Analysis Dashboard – Power BI
 
 ## 1. Project Overview
 This project focuses on analyzing sales data using Microsoft Power BI. The main objective is to clean the dataset, perform calculations, analyze sales and profit, and create an interactive dashboard.
